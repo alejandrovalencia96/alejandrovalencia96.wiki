@@ -1,7 +1,5 @@
-# ¡Bienvenido a la wiki!
+# Explorador de secciones
 
-Aquí podrás encontrar todas las secciones para poder implementar tu proyecto de manera rápida y simple.
+Aquí tienes el acceso directo a todas las secciones principales.
 
-## Índice de navegación
-
-[Explicación del proyecto](./Proyecto)
+[Proyecto](./Proyecto)
